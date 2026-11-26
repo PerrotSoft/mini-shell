@@ -64,8 +64,5 @@ char* shellrun(char* command) {
 }
 
 int main() {
-	char* str = "hello";
-	str = 'H'; // 💥 Программа аварийно упадёт (Segmentation Fault)!
-	printf("%s\n", str);
 	return 0;
 }
